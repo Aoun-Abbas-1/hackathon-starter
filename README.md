@@ -3,4 +3,4 @@ A starter repository for a weekend hackathon.
 
 ## Setup
 
-Clone the repo and work inside the starter/ folder.
+Read [TEAM_CHECKLIST.md](TEAM_CHECKLIST.md), then clone the repo and work inside the team-work/ folder.
